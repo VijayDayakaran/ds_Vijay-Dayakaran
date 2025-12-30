@@ -9,19 +9,33 @@ The analysis also aims to uncover hidden behavioral patterns and signals that ca
 ## Datasets Used
 
 ### 1. Bitcoin Market Sentiment (Fear & Greed Index)
-- Columns used:
-  - `date`
-  - `classification` (Fear, Extreme Fear, Neutral, Greed, Extreme Greed)
-- Purpose:
-  - Represents overall market psychology on a daily basis
+**Columns used:**
+- `date`
+- `classification` (Fear, Extreme Fear, Neutral, Greed, Extreme Greed)
+
+**Purpose:**
+- Represents overall market psychology on a daily basis
+
+**Note:**
+- The raw dataset is **not included in this repository** due to large file size.
+- It can be accessed from Kaggle using the link below:
+  https://www.kaggle.com/datasets/shambhosatishnangsre/bitcoin-market-sentiment-dataset
+
+---
 
 ### 2. Historical Trader Data (Hyperliquid)
-- Columns used:
-  - `Closed PnL`
-  - `Size USD`
-  - `Timestamp`
-- Purpose:
-  - Represents actual trader behavior and trade outcomes
+**Columns used:**
+- `Closed PnL`
+- `Size USD`
+- `Timestamp`
+
+**Purpose:**
+- Represents actual trader behavior and trade outcomes
+
+**Note:**
+- The raw dataset is **not included in this repository** due to large file size.
+- It can be accessed from Kaggle using the link below:
+  https://www.kaggle.com/datasets/shambhosatishnangsre/historical-trader-data
 
 ---
 
